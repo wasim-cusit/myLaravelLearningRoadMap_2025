@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP & Laravel Learning Roadmap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .checklist {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .checklist li {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #f1f1f1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .checklist input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        .reminder {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .reminder p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .btn {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PHP & Laravel Learning Roadmap</h1>
+    </header>
+
+    <div class="container">
+        <h2>Daily Learning Checklist</h2>
+        <ul class="checklist">
+            <li>
+                <input type="checkbox" id="module1"> <label for="module1">Introduction to PHP - Setup & Syntax</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module2"> <label for="module2">PHP Data Types, Variables, and Operators</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module3"> <label for="module3">Control Structures: If-Else, Loops</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module4"> <label for="module4">PHP Functions and Arrays</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module5"> <label for="module5">File Handling in PHP</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module6"> <label for="module6">Object-Oriented Programming in PHP</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module7"> <label for="module7">Working with Databases (MySQL & PDO)</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module8"> <label for="module8">Error Handling and Validation</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module9"> <label for="module9">Security Practices in PHP</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module10"> <label for="module10">Introduction to Laravel Framework</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module11"> <label for="module11">Routing, Controllers, Views in Laravel</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module12"> <label for="module12">Eloquent ORM in Laravel</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module13"> <label for="module13">Authentication and Middleware in Laravel</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module14"> <label for="module14">API Development with Laravel</label>
+            </li>
+            <li>
+                <input type="checkbox" id="module15"> <label for="module15">Advanced Laravel Concepts</label>
+            </li>
+        </ul>
+
+        <div class="reminder">
+            <p>Set a daily reminder to complete a module and check it off!</p>
+            <button class="btn" onclick="setReminder()">Send Reminder</button>
+        </div>
+    </div>
+
+    <script>
+        // Reminder function (just a placeholder)
+        function setReminder() {
+            alert("Remember to complete your module for today!");
+        }
+
+        // Check if each module is checked off
+        const checklist = document.querySelectorAll('.checklist input[type="checkbox"]');
+        checklist.forEach(item => {
+            item.addEventListener('change', () => {
+                if (item.checked) {
+                    item.nextElementSibling.style.textDecoration = 'line-through';
+                } else {
+                    item.nextElementSibling.style.textDecoration = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
